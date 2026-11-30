@@ -1,7 +1,7 @@
 {
  "_meta": {
-  "version": "2026-10-20",
-  "lastUpdated": "2026-10-20",
+  "version": "2026-11-30",
+  "lastUpdated": "2026-11-30",
   "source": "Financial Planner curated SG merchant list (repo). Your Drive merchants.json entries override these.",
   "confidence": {
    "reported": "Published by a named source (see source).",
@@ -3303,8 +3303,8 @@
     "CARDUP"
    ],
    "mccAlt": [],
-   "confidence": "typical",
-   "source": "",
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/28/how-to-change-mccs-to-earn-more-credit-card-rewards/",
    "notes": "Earns on DBS Altitude, UOB, AMEX; excluded on DBS WWMC, HSBC.",
    "id": "cardup"
   },
@@ -3322,6 +3322,86 @@
    "source": "",
    "notes": "",
    "id": "ipaymy"
+  },
+  {
+   "name": "Atome",
+   "service": "",
+   "mcc": "5999",
+   "category": "Retail",
+   "channel": "online",
+   "aliases": [
+    "ATOME"
+   ],
+   "mccAlt": [],
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/28/how-to-change-mccs-to-earn-more-credit-card-rewards/",
+   "notes": "Buy now, pay later: MileLion reports all purchases code as 5999, whatever the shop.",
+   "id": "atome"
+  },
+  {
+   "name": "Giftano",
+   "service": "",
+   "mcc": "5999",
+   "category": "Vouchers",
+   "channel": "online",
+   "aliases": [
+    "GIFTANO"
+   ],
+   "mccAlt": [],
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/28/how-to-change-mccs-to-earn-more-credit-card-rewards/",
+   "notes": "Gift card purchases.",
+   "id": "giftano"
+  },
+  {
+   "name": "Wogi",
+   "service": "",
+   "mcc": "5947",
+   "category": "Vouchers",
+   "channel": "online",
+   "aliases": [
+    "WOGI"
+   ],
+   "mccAlt": [],
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/28/how-to-change-mccs-to-earn-more-credit-card-rewards/",
+   "notes": "Gift card purchases. MileLion says new registrations are suspended.",
+   "id": "wogi"
+  },
+  {
+   "name": "Frasers Experience",
+   "service": "",
+   "mcc": "5965",
+   "category": "Vouchers",
+   "channel": "online",
+   "aliases": [
+    "FRASERS EXPERIENCE"
+   ],
+   "mccAlt": [
+    "6513"
+   ],
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/28/how-to-change-mccs-to-earn-more-credit-card-rewards/",
+   "notes": "Gift cards bought in the app. Pending shows 6513, posts as 5965.",
+   "id": "frasers-experience"
+  },
+  {
+   "name": "Grab",
+   "service": "GrabUnlimited",
+   "mcc": "5812",
+   "category": "Subscriptions",
+   "channel": "online",
+   "aliases": [
+    "GRABUNLIMITED",
+    "GRAB UNLIMITED"
+   ],
+   "mccAlt": [
+    "4121"
+   ],
+   "confidence": "reported",
+   "source": "https://milelion.com/2026/11/27/how-to-check-merchant-category-codes-mccs-before-making-a-purchase/",
+   "notes": "MileLion: 5812 on Visa, 4121 on Mastercard.",
+   "id": "grab-grabunlimited"
   }
  ]
 }

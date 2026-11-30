@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "rulesVersion": "2026-11-16",
-  "generatedAt": "2026-11-16T08:50:41+08:00",
+  "rulesVersion": "2026-11-30",
+  "generatedAt": "2026-11-30T09:01:22+08:00",
   "generatedBy": "Weekly scheduled refresh",
   "notes": "mpd = miles per S$ for the card's best airline programme, including the base rate. pct = total cashback % including base. Caps are in S$ of spend unless the cap group says cashback. Items with verify:true need a T&C check.",
   "sharedLists": {
@@ -413,6 +413,10 @@
           ],
           [
             "singtel"
+          ],
+          [
+            "simplygo",
+            "bus mrt"
           ]
         ]
       },
@@ -484,7 +488,10 @@
         "feeSGD": 0
       },
       "sources": [
-        "https://milelion.com/2026/07/18/faqs-dbs-yuu-card-yuu-points-and-10-mpd-at-yuu-merchants/"
+        "https://milelion.com/2026/07/18/faqs-dbs-yuu-card-yuu-points-and-10-mpd-at-yuu-merchants/",
+        "https://milelion.com/2025/09/01/dbs-yuu-card-boosts-bonus-cap-and-min-spend-adds-10-mpd-for-simplygo/",
+        "https://milelion.com/2026/06/27/review-dbs-yuu-card/",
+        "https://blog.moneysmart.sg/credit-cards/dbs-yuu-card-review/"
       ]
     },
     {
@@ -1091,10 +1098,12 @@
             "mccExclude": [
               "@TRAVEL",
               "@TRANSIT",
-              "4121"
+              "4789",
+              "5962"
             ]
           },
-          "notes": "Citi treats ride-hailing as travel-related."
+          "notes": "Ride-hailing (MCC 4121) paid online earns 4 mpd; it is not on Citi's travel list (MileLion 29 Nov 2026, Mainly Miles). Verify: Citi also excludes 'transit-related' transactions without defining them, calls its travel list non-exhaustive, and its separate exclusion list has not been checked.",
+          "verify": true
         },
         {
           "id": "citi-fashion",
@@ -1123,9 +1132,13 @@
       "sources": [
         "https://milelion.com/2026/10/04/get-16000-bonus-miles-with-a-new-citi-rewards-card/",
         "https://mainlymiles.com/2026/08/08/last-two-months-for-the-citi-rewards-visa-card/",
-        "https://mainlymiles.com/2026/10/25/still-alive-my-citi-rewards-visa-card/"
+        "https://mainlymiles.com/2026/10/25/still-alive-my-citi-rewards-visa-card/",
+        "https://milelion.com/2026/11/22/die-another-day-citi-rewards-visa-sets-next-batch-of-retirements/",
+        "https://milelion.com/2026/11/29/explained-citi-rewards-card-blacklist-for-travel-related-transactions/",
+        "https://mainlymiles.com/2026/08/18/citi-rewards-card-review-2026/",
+        "https://www.citibank.com.sg/credit-cards/rewards/citi-rewards-card/pdf/10x-rewards-promotion-terms-and-conditions-2020.pdf"
       ],
-      "notes": "Citi Rewards Visa is being retired in batches: notified cardholders were moved to the Mastercard on 15 Oct 2026, but some unnotified Visas still earn 4 mpd (separate S$1,000 cap; end date unconfirmed, expected early 2027 at earliest). Once the Visa is gone the cap is S$1,000 on the Mastercard alone."
+      "notes": "Citi Rewards Visa is being retired in batches. The first batch went on 15 Oct 2026. For Visa holders sent the new notice, the last day to use the card is 24 Feb 2027; transactions posting from 25 Feb 2027 earn no ThankYou points, points move to the Citi Rewards Mastercard and recurring payments on the Visa are cancelled. Until retirement the Visa has its own S$1,000 cap; afterwards the cap is S$1,000 on the Mastercard alone."
     },
     {
       "id": "hsbc-revolution",
@@ -1505,6 +1518,10 @@
     }
   ],
   "changeLog": [
-    "AMEX KrisFlyer Credit Card: base earn rate 1.1 → 1.3 mpd for local and foreign-currency spend, from 1 Nov 2026. SIA/Scoot/KrisShop/Pelago stays 2 mpd and Grab stays 2 mpd on the first S$200 a month. Tests updated (Grab example now 1.3 mpd on the spend above the cap). (MileLion 3 Nov, Mainly Miles 4 Nov 2026)"
+    "Citi Rewards: the Visa's next retirement batch is 24 Feb 2027 (last day to use it, for holders sent a notice). Transactions posting from 25 Feb earn no points, points move to the Mastercard and Visa recurring payments are cancelled. No rate change. (MileLion 22 Nov 2026)",
+    "Citi Rewards correction: online ride-hailing (MCC 4121, e.g. Grab, Gojek) now counts for 4 mpd; the app wrongly excluded it. Marked 'verify' because Citi's undefined 'transit-related' exclusion and separate exclusion list are unchecked. (MileLion 29 Nov 2026, Mainly Miles 18 Aug 2026)",
+    "Citi Rewards correction: MCC 4789 (other transport services) and 5962 (travel arrangement direct marketing) no longer earn the online 4 mpd. (Citi 10X T&C effective 1 Apr 2024; MileLion 29 Nov 2026)",
+    "DBS yuu correction: SimplyGo bus/MRT now counts as one of the 4 yuu merchants needed for 10 mpd. (MileLion 1 Sep 2025 and 27 Jun 2026, MoneySmart)",
+    "Merchant list: added Atome (MCC 5999), Giftano (5999), Wogi (5947), Frasers Experience (5965) and GrabUnlimited (5812 Visa / 4121 Mastercard); CardUp (7399) is now source-confirmed. (MileLion 27–28 Nov 2026)"
   ]
 }
