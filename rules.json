@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "rulesVersion": "2026-11-30",
-  "generatedAt": "2026-11-30T09:01:22+08:00",
+  "rulesVersion": "2026-12-14",
+  "generatedAt": "2026-12-14T08:55:45+08:00",
   "generatedBy": "Weekly scheduled refresh",
   "notes": "mpd = miles per S$ for the card's best airline programme, including the base rate. pct = total cashback % including base. Caps are in S$ of spend unless the cap group says cashback. Items with verify:true need a T&C check.",
   "sharedLists": {
@@ -363,8 +363,8 @@
       "reward": {
         "type": "miles",
         "unit": "yuu Points",
-        "mpd": 0.28,
-        "fcyMpd": 0.28,
+        "mpd": 0.14,
+        "fcyMpd": 0.14,
         "rounding": {
           "block": 1
         }
@@ -491,7 +491,8 @@
         "https://milelion.com/2026/07/18/faqs-dbs-yuu-card-yuu-points-and-10-mpd-at-yuu-merchants/",
         "https://milelion.com/2025/09/01/dbs-yuu-card-boosts-bonus-cap-and-min-spend-adds-10-mpd-for-simplygo/",
         "https://milelion.com/2026/06/27/review-dbs-yuu-card/",
-        "https://blog.moneysmart.sg/credit-cards/dbs-yuu-card-review/"
+        "https://blog.moneysmart.sg/credit-cards/dbs-yuu-card-review/",
+        "https://mainlymiles.com/2026/12/13/dbs-yuu-card-review-2026/"
       ]
     },
     {
@@ -1518,10 +1519,6 @@
     }
   ],
   "changeLog": [
-    "Citi Rewards: the Visa's next retirement batch is 24 Feb 2027 (last day to use it, for holders sent a notice). Transactions posting from 25 Feb earn no points, points move to the Mastercard and Visa recurring payments are cancelled. No rate change. (MileLion 22 Nov 2026)",
-    "Citi Rewards correction: online ride-hailing (MCC 4121, e.g. Grab, Gojek) now counts for 4 mpd; the app wrongly excluded it. Marked 'verify' because Citi's undefined 'transit-related' exclusion and separate exclusion list are unchecked. (MileLion 29 Nov 2026, Mainly Miles 18 Aug 2026)",
-    "Citi Rewards correction: MCC 4789 (other transport services) and 5962 (travel arrangement direct marketing) no longer earn the online 4 mpd. (Citi 10X T&C effective 1 Apr 2024; MileLion 29 Nov 2026)",
-    "DBS yuu correction: SimplyGo bus/MRT now counts as one of the 4 yuu merchants needed for 10 mpd. (MileLion 1 Sep 2025 and 27 Jun 2026, MoneySmart)",
-    "Merchant list: added Atome (MCC 5999), Giftano (5999), Wogi (5947), Frasers Experience (5965) and GrabUnlimited (5812 Visa / 4121 Mastercard); CardUp (7399) is now source-confirmed. (MileLion 27–28 Nov 2026)"
+    "DBS yuu correction: spend outside yuu merchants earns 0.14 mpd (0.5 yuu Point per S$1), local and foreign currency, not 0.28 mpd. yuu merchant and SimplyGo rates are unchanged. (MileLion 27 Jun 2026, Mainly Miles 13 Dec 2026)"
   ]
 }
