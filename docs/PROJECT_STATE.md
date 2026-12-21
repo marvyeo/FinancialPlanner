@@ -1,7 +1,7 @@
 # Financial Planner — Project State
 
-> **Next chat name: `Financial Planner ver 13`**
-> Claude: your FIRST reply in a new chat must start with "Rename this chat to: **Financial Planner ver 13**" (you can't rename chats yourself). In your first commit this session, bump the number here by 1.
+> **Next chat name: `Financial Planner ver 14`**
+> Claude: your FIRST reply in a new chat must start with "Rename this chat to: **Financial Planner ver 14**" (you can't rename chats yourself). In your first commit this session, bump the number here by 1.
 
 > ## ▶ RESUME HERE (ver 10 → 11, 2026-11-22, handoff)
 > **Done in ver 10:** roadmap 1–3 and 5 (importer, statement matching, capture instructions per person, history migration: Marvin's and Caroline's trackers both fully in the ledger through 15 Nov). Statement coverage grid (Month-end check), Data management ribbon at top of Settings, paste-JSON chat import, per-card "no statements expected" option. Live on `main`, `sw.js` v10, 69 tests.
@@ -76,7 +76,7 @@
 | Tests | `node tests/engine.test.js` → 69 passing |
 | Data | Google Drive `financialplanner-data.json` (+ `merchants.json`), scope `drive.file` |
 | OAuth client | `669494100250-gvromuq72r7j0djmkd4vdbdq5damncj7.apps.googleusercontent.com` (GCP project number 669494100250) |
-| Rules refresh | `RULES_REFRESH.md` weekly → `rules.json` (version 2026-11-30) → in-app banner |
+| Rules refresh | `RULES_REFRESH.md` weekly → `rules.json` (version 2026-12-21) → in-app banner |
 | Commit trailer | `Co-Authored-By: <model> <noreply@anthropic.com>` (model named in the session's attribution reminder) + `Claude-Session: <session url>` |
 
 ### Pages
@@ -133,3 +133,4 @@ recommend / analyseLedger / ledgerEarnings (card engine, caps, conditions, miles
 - 2026-11-22 (ver 10, docs only): handoff block for ver 11; Caroline's Oct–Nov tracker rows imported by Marvin (61 adds).
 - 2026-11-30 (weekly rules refresh, ver 11 bump): `rules.json` rulesVersion 2026-11-30. Citi Rewards: next Visa retirement batch 24 Feb 2027; corrections: online ride-hailing (4121) earns 4 mpd (flagged verify), MCCs 4789/5962 excluded. DBS yuu: SimplyGo now counts toward the 4 merchants (correction). `merchants-sg.json`: +Atome, Giftano, Wogi, Frasers Experience, GrabUnlimited; CardUp source-confirmed. 69 tests pass, none changed. Next chat name bumped to ver 12.
 - 2026-12-14 (weekly rules refresh, ver 12 bump): `rules.json` rulesVersion 2026-12-14. DBS yuu base rate 0.28 → 0.14 mpd (local + FCY) on non-yuu spend. No other rate changes confirmed. Next chat name bumped to ver 13.
+- 2026-12-21 (weekly rules refresh, ver 13 bump): `rules.json` rulesVersion 2026-12-21. Citi Rewards: official exclusion list applied (transit, AXS, parking, government and other MCCs earn nothing); online ride-hailing no longer flagged verify. Amaze/Instarem close 31 Jan 2027: removed the Amaze MCC-lookup tip from `merchants-sg.json`. Next chat name bumped to ver 14.

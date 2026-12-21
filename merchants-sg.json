@@ -1,14 +1,14 @@
 {
  "_meta": {
-  "version": "2026-11-30",
-  "lastUpdated": "2026-11-30",
+  "version": "2026-12-21",
+  "lastUpdated": "2026-12-21",
   "source": "Financial Planner curated SG merchant list (repo). Your Drive merchants.json entries override these.",
   "confidence": {
    "reported": "Published by a named source (see source).",
    "typical": "Standard MCC for this kind of merchant in SG; not independently confirmed.",
    "unverified": "Best guess. Check your statement or HeyMax / DBS digibot and correct it."
   },
-  "howToCheck": "HeyMax merchant search; or lock a DBS card and read the declined MCC in digibot; or the Instarem app with an Amaze-paired card.",
+  "howToCheck": "HeyMax merchant search; or lock a DBS card and read the declined MCC in digibot; or check HWZ / MileLion MCC reports.",
   "sources": [
    "https://blog.moneysmart.sg/credit-cards/mcc-codes-singapore/",
    "https://themoneybees.co/blog/mcc-codes-singapore-for-credit-cards",
